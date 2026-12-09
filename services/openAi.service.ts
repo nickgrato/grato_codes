@@ -1,6 +1,6 @@
 import axios, { AxiosResponse } from 'axios'
-const URL = `https://grato-backend.fly.dev`
-// const URL = `http://127.0.0.1:5000`
+import { API_URL } from 'const/Api'
+const URL = API_URL
 import { MessageT } from 'types'
 
 const PROTOCOLS = {

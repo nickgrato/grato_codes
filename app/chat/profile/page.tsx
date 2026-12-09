@@ -39,8 +39,9 @@ const Page = () => {
 
     const getObsidianApiKey = async () => {
       const data = await getObsidianData()
+      if (!data) return
       setObsidianData(data)
-      setNewObsidianKey(data.apiKey)
+      setNewObsidianKey(data.apiKey ?? '')
     }
     getUserData()
     getObsidianApiKey()

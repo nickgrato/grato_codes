@@ -1,13 +1,12 @@
 import axios, { AxiosResponse } from 'axios'
+import { API_URL } from 'const/Api'
 import { ArtifactT, NewArtifactT } from 'models/Artifacts'
 import { setCookie, getCookie, deleteCookie } from 'cookies-next'
 export enum cookiesE {
   GRATO_TOKEN = '_grato_token',
 }
-// const URL = `https://grato-api.fly.dev/vehicles`
-const URL = `https://grato-backend.fly.dev`
+const URL = API_URL
 
-// const URL = `http://127.0.0.1:5000`
 const token = getCookie(cookiesE.GRATO_TOKEN)
 const PROTOCOLS = {
   headers: {

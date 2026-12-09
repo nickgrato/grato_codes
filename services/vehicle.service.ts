@@ -1,8 +1,8 @@
 import axios, { AxiosResponse } from 'axios'
+import { API_URL } from 'const/Api'
 import { VehicleT, NewVehicleT } from 'models/Vehicle'
 
-// const URL = `https://grato-api.fly.dev/vehicles`
-const URL = `http://127.0.0.1:5000`
+const URL = API_URL
 const PROTOCOLS = {
   headers: {
     'content-type': 'application/json',
